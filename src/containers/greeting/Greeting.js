@@ -22,7 +22,9 @@ export default function Greeting() {
           <div className="greeting-text-div">
             <div>
               <h1
-                className={isDark ? "dark-mode greeting-text" : "greeting-text"}
+                className={
+                  isDark ? "greeting-text greeting-text-dark" : "greeting-text"
+                }
               >
                 {" "}
                 {greeting.title}{" "}
@@ -31,7 +33,7 @@ export default function Greeting() {
               <p
                 className={
                   isDark
-                    ? "dark-mode greeting-text-p"
+                    ? "greeting-text-p greeting-text-p-dark"
                     : "greeting-text-p subTitle"
                 }
               >

@@ -18,16 +18,14 @@ export default function Contact() {
             <p
               className={
                 isDark
-                  ? "dark-mode contact-subtitle"
+                  ? "contact-subtitle contact-subtitle-dark"
                   : "subTitle contact-subtitle"
               }
             >
               {contactInfo.subtitle}
             </p>
             <div
-              className={
-                isDark ? "dark-mode contact-text-div" : "contact-text-div"
-              }
+              className="contact-text-div"
             >
               {contactInfo.number && (
                 <>

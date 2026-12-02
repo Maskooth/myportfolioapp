@@ -3,6 +3,7 @@
 .education-card {
   display: flex;
   flex-direction: row;
+  background: transparent;
 }
 
 .education-card:hover + .education-card-border {
@@ -60,6 +61,11 @@
   margin: 0px;
   padding-top: 0.8rem;
   line-height: normal;
+}
+
+.education-text-subHeader-dark,
+.education-text-duration-dark {
+  color: $textColorDark !important;
 }
 
 .education-text-duration {

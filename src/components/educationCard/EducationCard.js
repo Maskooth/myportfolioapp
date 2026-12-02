@@ -41,16 +41,18 @@ export default function EducationCard({school}) {
               <h5
                 className={
                   isDark
-                    ? "dark-mode education-text-subHeader"
+                    ? "education-text-subHeader education-text-subHeader-dark"
                     : "education-text-subHeader"
                 }
               >
                 {school.subHeader}
               </h5>
               <p
-                className={`${
-                  isDark ? "dark-mode" : ""
-                } education-text-duration`}
+                className={
+                  isDark
+                    ? "education-text-duration education-text-duration-dark"
+                    : "education-text-duration"
+                }
               >
                 {school.duration}
               </p>

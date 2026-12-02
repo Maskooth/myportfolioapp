@@ -18,13 +18,31 @@
   line-height: 1.5rem;
 }
 .project-card {
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   background-color: $lightBackground2;
   padding: 1.5rem;
   border-radius: 10px;
   border: 1px solid $lightBorder1;
-  justify-content: center;
+  justify-content: flex-start;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card::before {
+  position: absolute;
+  top: 0;
+  left: 12%;
+  width: 76%;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: linear-gradient(90deg, transparent, $buttonColor, transparent);
+  content: "";
+  opacity: 0.55;
+  transform: scaleX(0.45);
+  transition: transform 0.35s ease, opacity 0.35s ease;
 }
 .project-card-light {
   box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
@@ -41,14 +59,68 @@
 }
 
 .project-detail {
+  display: flex;
+  flex-direction: column;
   text-align: center;
 }
+
+.project-card-footer {
+  margin-top: 0.9rem;
+}
+.project-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 0.5rem;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.project-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  padding: 0.65rem 0.7rem;
+  border: 1px solid rgba(100, 100, 120, 0.09);
+  border-radius: 7px;
+  background: rgba(100, 100, 120, 0.035);
+  color: $cardSubtitle;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.project-features li:hover {
+  transform: translateX(3px);
+  border-color: rgba(100, 100, 120, 0.2);
+}
+
+.project-features i {
+  flex: 0 0 1rem;
+  margin-top: 0.15rem;
+  color: $buttonColor;
+  text-align: center;
+}
+
 .project-card-light:hover {
+  transform: translateY(-7px);
   box-shadow: $lightBoxShadowDark 0px 20px 30px -10px;
 }
 .project-card-dark:hover {
+  transform: translateY(-7px);
   box-shadow: 0px 20px 30px -10px $darkBoxShadow;
 }
+
+.project-card:hover::before {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.dark-mode.project-card {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
 .project-image {
   position: relative;
   height: 250px;
@@ -56,12 +128,99 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  border-radius: 8px;
+  background: rgba(100, 100, 120, 0.035);
+}
+
+.project-image img {
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.06);
 }
 
 .projects-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 1rem 1rem;
+}
+
+.project-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0 2.5rem;
+}
+
+.project-impact-card {
+  position: relative;
+  padding: 1.35rem 1.5rem;
+  overflow: hidden;
+  border: 1px solid $lightBorder1;
+  border-radius: 12px;
+  background: $lightBackground2;
+  box-shadow: $lightBoxShadowDark 0px 8px 24px -18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-impact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: $lightBoxShadowDark 0px 16px 28px -18px;
+}
+
+.project-impact-index {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: $subTitle;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.project-impact-metric {
+  margin: 0 0 0.75rem;
+  color: $buttonColor;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.project-impact-card h3 {
+  margin: 0 0 0.5rem;
+  color: $titleColor;
+  font-size: 1.05rem;
+}
+
+.project-impact-description {
+  margin: 0;
+  color: $cardSubtitle;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.dark-mode .project-impact-card {
+  background: $darkBackground;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.dark-mode .project-impact-card h3 {
+  color: $textColorDark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-impact-card,
+  .project-card,
+  .project-card::before,
+  .project-image img,
+  .project-features li {
+    transition: none;
+  }
+
+  .project-card-light:hover,
+  .project-card-dark:hover,
+  .project-features li:hover {
+    transform: none;
+  }
 }
 
 .project-card-footer span.project-tag {

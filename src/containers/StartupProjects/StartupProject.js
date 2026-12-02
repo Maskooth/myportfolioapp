@@ -32,6 +32,21 @@ export default function StartupProject() {
             {bigProjects.subtitle}
           </p>
 
+          <div className="project-impact-grid">
+            {bigProjects.impactHighlights.map((highlight, index) => (
+              <article className="project-impact-card" key={highlight.title}>
+                <span className="project-impact-index">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <p className="project-impact-metric">{highlight.metric}</p>
+                <h3>{highlight.title}</h3>
+                <p className="project-impact-description">
+                  {highlight.description}
+                </p>
+              </article>
+            ))}
+          </div>
+
           <div className="projects-container">
             {bigProjects.projects.map((project, i) => {
               return (
@@ -65,6 +80,16 @@ export default function StartupProject() {
                     >
                       {project.projectDesc}
                     </p>
+                    {project.features ? (
+                      <ul className="project-features">
+                        {project.features.map(feature => (
+                          <li key={feature.label}>
+                            <i className={feature.icon} aria-hidden="true" />
+                            <span>{feature.label}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
                     {project.footerLink ? (
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {

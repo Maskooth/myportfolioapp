@@ -48,6 +48,11 @@
   color: $textColor !important;
 }
 
+.greeting-text-dark,
+.greeting-text-p-dark {
+  color: $textColorDark !important;
+}
+
 .greeting-text-p {
   font-size: 30px;
   line-height: 40px;

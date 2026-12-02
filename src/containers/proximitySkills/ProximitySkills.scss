@@ -1,0 +1,191 @@
+@import "../../_globalColor";
+
+.proximity-skills-section {
+  padding: 4.5rem 1.5rem 3.5rem;
+  overflow: hidden;
+  background: radial-gradient(
+      ellipse at 80% 15%,
+      rgba(108, 99, 255, 0.09),
+      transparent 38%
+    ),
+    $lightBackground3;
+}
+
+.proximity-skills-content {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+.proximity-skills-intro {
+  max-width: 660px;
+  margin-bottom: 2rem;
+}
+
+.proximity-skills-eyebrow {
+  margin: 0 0 0.55rem;
+  color: $buttonColor;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.proximity-skills-intro h2 {
+  margin: 0;
+  color: $titleColor;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.proximity-skills-intro > p:last-child {
+  margin: 0.85rem 0 0;
+  color: $subTitle;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.proximity-skill-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+  perspective: 900px;
+}
+
+.proximity-skill-card {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 132px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 1rem 0.5rem 0.85rem;
+  border: 1px solid rgba(40, 46, 63, 0.09);
+  border-radius: 16px;
+  background: $lightBackground2;
+  box-shadow: 0 8px 26px rgba(31, 37, 56, 0.045);
+  text-align: center;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.proximity-skill-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 15px;
+  background: rgba(100, 91, 235, 0.08);
+  color: var(--skill-color);
+  font-size: 2rem;
+}
+
+.proximity-skill-icon .fa-js {
+  padding: 0.16rem 0.25rem;
+  border-radius: 4px;
+  background: var(--skill-color);
+  color: #242424;
+  font-size: 1.5rem;
+}
+
+.proximity-skill-mark {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.proximity-skill-name {
+  color: $titleColor;
+  font-size: 0.79rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.proximity-skill-group {
+  color: $subTitle;
+  font-size: 0.65rem;
+  line-height: 1;
+}
+
+.proximity-skills-hint {
+  margin: 1.2rem 0 0;
+  color: $subTitle;
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+.dark-mode .proximity-skills-section {
+  background: radial-gradient(
+      ellipse at 80% 15%,
+      rgba(108, 99, 255, 0.14),
+      transparent 38%
+    ),
+    $darkBackground;
+}
+
+.dark-mode .proximity-skills-intro h2,
+.dark-mode .proximity-skill-name {
+  color: $textColorDark;
+}
+
+.dark-mode .proximity-skill-card {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: #202735;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.14);
+}
+
+.dark-mode .proximity-skill-icon {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+@media (max-width: 1050px) {
+  .proximity-skill-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .proximity-skill-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (max-width: 560px) {
+  .proximity-skills-section {
+    padding: 3rem 1rem;
+  }
+
+  .proximity-skill-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .proximity-skill-card {
+    min-height: 116px;
+    padding: 0.75rem 0.3rem;
+    border-radius: 12px;
+  }
+
+  .proximity-skill-icon {
+    width: 46px;
+    height: 46px;
+    font-size: 1.75rem;
+  }
+
+  .proximity-skill-name {
+    font-size: 0.7rem;
+  }
+
+  .proximity-skills-hint {
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .proximity-skill-card {
+    will-change: auto;
+  }
+}

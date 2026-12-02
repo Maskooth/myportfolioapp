@@ -132,16 +132,6 @@ const educationInfo = {
   display: true,
   schools: [
     {
-      schoolName: "E.G.S Pillay Engineering College",
-      logo: require("./assets/images/Egs.jpg"),
-      subHeader: "Master of Computer Application (MCA)",
-      duration: "06/2020 – 03/2022",
-      desc: "Specialized in advanced software development and enterprise applications.",
-      descBullets: [
-        "Focus on core programming skills, analytical thinking, and system design."
-      ]
-    },
-    {
       schoolName: "E.G.S Pillay Arts & Science College",
       logo: require("./assets/images/Egs.jpg"),
       subHeader: "Bachelor of Science in Computer Science (B.Sc)",
@@ -149,6 +139,16 @@ const educationInfo = {
       desc: "Built a strong foundation in programming, algorithms, and data structures.",
       descBullets: [
         "Learned core concepts of computer science including OS, DBMS, and networking."
+      ]
+    },
+    {
+      schoolName: "E.G.S Pillay Engineering College",
+      logo: require("./assets/images/Egs.jpg"),
+      subHeader: "Master of Computer Application (MCA)",
+      duration: "06/2020 – 03/2022",
+      desc: "Specialized in advanced software development and enterprise applications.",
+      descBullets: [
+        "Focus on core programming skills, analytical thinking, and system design."
       ]
     }
   ]
@@ -230,12 +230,49 @@ const openSource = {
 const bigProjects = {
   title: "Projects",
   subtitle: "SOME KEY WORK PROJECTS THAT I CONTRIBUTED TO",
+  impactHighlights: [
+    {
+      metric: "30%",
+      title: "Faster experiences",
+      description:
+        "Improved application performance and reduced page load times by up to 30%."
+    },
+    {
+      metric: "Angular + React",
+      title: "Scalable frontend architecture",
+      description:
+        "Built reusable interfaces and modular applications for complex business workflows."
+    },
+    {
+      metric: "Real time",
+      title: "Connected operations",
+      description:
+        "Delivered live dashboards and data-rich tools with RxJS, Socket.IO, and AG Grid."
+    }
+  ],
   projects: [
+    {
+      image: require("./assets/images/shipsoft.svg")?.default || require("./assets/images/shipsoft.svg"),
+      projectName: "Shipsoft Trading and UCO Collection",
+      projectDesc:
+        "Purchase, sales, inventory, CRM and finance in one connected workspace.",
+      features: [
+        {icon: "fas fa-shopping-cart", label: "Purchase & procurement workflows"},
+        {icon: "fas fa-users", label: "CRM & complete sales workflow"},
+        
+      ],
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://moltech.shipsoft.co:3005/login"
+        }
+      ]
+    },
     {
       image: require("./assets/images/shipsoft.svg")?.default || require("./assets/images/shipsoft.svg"),
       projectName: "ShipSoft",
       projectDesc:
-        "Built a web-based logistics system for managing shipments, orders, and workflows. Implemented real-time tracking using Socket.IO for live updates. Created scalable dashboards and role-based access control for secure user management.",
+        "Built a connected platform for purchase and procurement, CRM and end-to-end sales, and complete trading workflows. It provides real-time operational visibility and tracking, secure role-based access, and links every operation with accounts.",
       footerLink: [
         {
           name: "Visit Website",
