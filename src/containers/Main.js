@@ -73,16 +73,6 @@ const Main = () => {
             duration: reducedMotion ? 0.3 : 1
           },
           "-=0.55"
-        )
-        .from(
-          "#greeting .button-greeting-div .main-button",
-          {
-            autoAlpha: 0,
-            y: reducedMotion ? 4 : 14,
-            stagger: reducedMotion ? 0 : 0.12,
-            duration: reducedMotion ? 0.25 : 0.45
-          },
-          "-=0.45"
         );
 
       const revealGroups = [
