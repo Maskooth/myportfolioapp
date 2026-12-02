@@ -39,9 +39,7 @@ export default function Greeting() {
               >
                 {greeting.subTitle}
               </p>
-              <div id="resume" className="empty-div"></div>
-              <SocialMedia />
-              <div className="button-greeting-div">
+              <div id="resume" className="button-greeting-div">
                 <Button text="Contact me" href="#contact" />
                 {greeting.resumeLink && (
                   <Button 
@@ -52,6 +50,7 @@ export default function Greeting() {
                   />
                 )}
               </div>
+              <SocialMedia />
             </div>
           </div>
           <div className="greeting-image-div">

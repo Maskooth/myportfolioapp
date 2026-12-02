@@ -36,7 +36,26 @@
 
 .button-greeting-div {
   display: flex;
-  margin-top: 40px;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.button-greeting-div .main-button {
+  margin-right: 0;
+  margin-top: 0;
+}
+
+.greeting-text-p {
+  margin-bottom: 0.5rem;
+}
+
+.greeting-text-div .social-media-div {
+  margin-top: 0.5rem;
+}
+
+.greeting-text-div .social-media-div .icon-button:first-child i {
+  margin-left: 0;
 }
 .download-link-button {
   text-decoration: none;
@@ -106,7 +125,7 @@
 }
 @media (max-width: 768px) {
   .button-greeting-div {
-    justify-content: space-around;
+    justify-content: center;
   }
   .greeting-text {
     font-size: 30px;
