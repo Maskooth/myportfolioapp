@@ -20,13 +20,49 @@ const skills = [
     group: "Frameworks"
   },
   {
+    name: "Vue.js",
+    icon: "fab fa-vuejs",
+    color: "#4fc08d",
+    group: "Frameworks"
+  },
+  {
+    name: "Next.js",
+    mark: "N",
+    color: "#111111",
+    group: "Frameworks"
+  },
+  {
     name: "Node.js",
     icon: "fab fa-node-js",
     color: "#339933",
     group: "Frameworks"
   },
+  {
+    name: "MongoDB",
+    icon: "fas fa-leaf",
+    color: "#47a248",
+    group: "Data"
+  },
   {name: "RxJS", mark: "Rx", color: "#b7178c", group: "Libraries"},
   {name: "NgRx", mark: "Ng", color: "#ba2bd2", group: "Libraries"},
+  {
+    name: "React Router",
+    icon: "fas fa-route",
+    color: "#ca4245",
+    group: "React ecosystem"
+  },
+  {
+    name: "Redux Toolkit",
+    mark: "RT",
+    color: "#764abc",
+    group: "React ecosystem"
+  },
+  {
+    name: "Three.js",
+    icon: "fas fa-cube",
+    color: "#7652e8",
+    group: "Libraries"
+  },
   {name: "GSAP", mark: "G", color: "#88ce02", group: "Libraries"},
   {
     name: "Tailwind CSS",
@@ -39,6 +75,12 @@ const skills = [
     icon: "fas fa-layer-group",
     color: "#3f51b5",
     group: "UI & data"
+  },
+  {
+    name: "Material UI",
+    icon: "fas fa-layer-group",
+    color: "#007fff",
+    group: "React ecosystem"
   },
   {name: "NG Zorro", mark: "Z", color: "#1677ff", group: "UI & data"},
   {name: "AG Grid", mark: "AG", color: "#00a98f", group: "UI & data"},
@@ -81,12 +123,6 @@ const skills = [
   },
   {name: "npm", icon: "fab fa-npm", color: "#cb3837", group: "Tools"},
   {name: "Azure Boards", mark: "A", color: "#0078d4", group: "Tools"},
-  {
-    name: "CI/CD",
-    icon: "fas fa-gears",
-    color: "#645beb",
-    group: "Tools"
-  }
 ];
 
 export default function ProximitySkills() {
@@ -168,8 +204,8 @@ export default function ProximitySkills() {
           <p className="proximity-skills-eyebrow">My toolkit</p>
           <h2 id="proximity-skills-heading">Languages &amp; packages</h2>
           <p>
-            The technologies I use to build responsive apps, data-rich tools,
-            and scalable frontend experiences.
+            Frontend frameworks, React tools, databases, and 3D libraries I use
+            to build modern web experiences.
           </p>
         </div>
 

@@ -241,7 +241,7 @@ const bigProjects = {
       metric: "Angular + React",
       title: "Scalable frontend architecture",
       description:
-        "Built reusable interfaces and modular applications for complex business workflows."
+        "Built reusable Angular and React interfaces and modular applications for complex business workflows."
     },
     {
       metric: "Real time",

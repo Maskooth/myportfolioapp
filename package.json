@@ -15,7 +15,8 @@
     "react-headroom": "^3.0.0",
     "react-scripts": "^5.0.1",
     "react-twitter-embed": "3.0.3",
-    "sass": "^1.32.8"
+    "sass": "^1.32.8",
+    "three": "^0.187.0"
   },
   "overrides": {
     "react-headroom": {

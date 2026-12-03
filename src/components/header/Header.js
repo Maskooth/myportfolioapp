@@ -46,6 +46,9 @@ function Header() {
               <a href="#skills">Skills</a>
             </li>
           )}
+          <li>
+            <a href="#threejs">3D Study</a>
+          </li>
           {viewExperience && (
             <li>
               <a href="#experience">Work Experiences</a>

@@ -7,6 +7,7 @@ import StackProgress from "./skillProgress/skillProgress";
 import ProximitySkills from "./proximitySkills/ProximitySkills";
 import WorkExperience from "./workExperience/WorkExperience";
 import Projects from "./projects/Projects";
+import ThreePlayground from "./threePlayground/ThreePlayground";
 import StartupProject from "./StartupProjects/StartupProject";
 import Achievement from "./achievement/Achievement";
 import Blogs from "./blogs/Blogs";
@@ -174,6 +175,7 @@ const Main = () => {
             <Education />
             <WorkExperience />
             <Projects />
+            <ThreePlayground />
             <StartupProject />
             <Achievement />
             <Blogs />

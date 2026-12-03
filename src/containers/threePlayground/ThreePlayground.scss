@@ -1,0 +1,360 @@
+@import "../../_globalColor";
+
+.three-playground {
+  width: min(1120px, 88%);
+  margin: 2rem auto 4rem;
+  padding: clamp(1.4rem, 4vw, 3rem);
+  overflow: hidden;
+  border: 1px solid rgba(118, 82, 232, 0.14);
+  border-radius: 28px;
+  background: radial-gradient(
+      ellipse at 76% 38%,
+      rgba(145, 119, 255, 0.13),
+      transparent 44%
+    ),
+    linear-gradient(135deg, #fbfaff 0%, #f4f2ff 100%);
+  color: $textColor;
+  box-shadow: 0 24px 70px rgba(52, 37, 105, 0.08);
+}
+
+.three-playground-dark {
+  border-color: rgba(166, 148, 255, 0.18);
+  background: radial-gradient(
+      ellipse at 76% 38%,
+      rgba(103, 79, 194, 0.22),
+      transparent 44%
+    ),
+    linear-gradient(135deg, #1b2030 0%, #171a29 100%);
+  color: $textColorDark;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.22);
+}
+
+.learning-path-header {
+  max-width: 760px;
+  margin: 0 auto 1.4rem;
+  text-align: center;
+}
+
+.three-playground-eyebrow {
+  margin: 0 0 0.7rem;
+  color: #7652e8;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.three-playground-dark .three-playground-eyebrow {
+  color: #b7a7ff;
+}
+
+.learning-path-header h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.8rem, 4vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.learning-path-header > p:last-child {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #757188;
+  font-size: 0.97rem;
+  line-height: 1.7;
+}
+
+.three-playground-dark .learning-path-header > p:last-child {
+  color: #b5b5c5;
+}
+
+.learning-path-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(245px, 0.85fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.2rem);
+}
+
+.three-playground-scene {
+  position: relative;
+  min-width: 0;
+  height: 350px;
+  overflow: hidden;
+  border: 1px solid rgba(132, 116, 190, 0.13);
+  border-radius: 20px;
+  background: radial-gradient(
+      ellipse at 50% 52%,
+      rgba(113, 90, 206, 0.1),
+      transparent 62%
+    ),
+    rgba(255, 255, 255, 0.3);
+}
+
+.three-playground-dark .three-playground-scene {
+  border-color: rgba(188, 178, 235, 0.1);
+  background: radial-gradient(
+      ellipse at 50% 52%,
+      rgba(113, 90, 206, 0.14),
+      transparent 62%
+    ),
+    rgba(10, 12, 23, 0.24);
+}
+
+.three-playground-scene canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.three-playground-scene canvas:active {
+  cursor: grabbing;
+}
+
+.three-playground-caption {
+  position: absolute;
+  right: 0.8rem;
+  bottom: 0.65rem;
+  left: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  color: #868197;
+  font: 600 0.55rem / 1.4 Montserrat, sans-serif;
+  letter-spacing: 0.1em;
+  pointer-events: none;
+}
+
+.three-playground-dark .three-playground-caption {
+  color: #aaa8bd;
+}
+
+.learning-stage-card {
+  min-height: 260px;
+  padding: 1.25rem 1.2rem;
+  border: 1px solid rgba(132, 116, 190, 0.15);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.three-playground-dark .learning-stage-card {
+  border-color: rgba(188, 178, 235, 0.13);
+  background: rgba(11, 13, 25, 0.3);
+}
+
+.learning-stage-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #817c94;
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.learning-stage-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  box-shadow: 0 0 12px currentColor;
+}
+
+.learning-stage-card h3 {
+  margin: 0.85rem 0 0.6rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.learning-stage-card > p {
+  margin: 0;
+  color: #757188;
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+
+.three-playground-dark .learning-stage-card > p {
+  color: #b5b5c5;
+}
+
+.learning-exercise {
+  margin-top: 1rem;
+  padding: 0.75rem 0.8rem;
+  border-radius: 11px;
+  background: rgba(118, 82, 232, 0.08);
+}
+
+.three-playground-dark .learning-exercise {
+  background: rgba(166, 148, 255, 0.1);
+}
+
+.learning-exercise span {
+  color: #7652e8;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.three-playground-dark .learning-exercise span {
+  color: #b7a7ff;
+}
+
+.learning-exercise p {
+  margin: 0.3rem 0 0;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.learning-stage-nav {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.learning-stage-button {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid rgba(132, 116, 190, 0.16);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.4);
+  color: #777287;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 160ms ease, background 160ms ease,
+    transform 160ms ease;
+}
+
+.three-playground-dark .learning-stage-button {
+  border-color: rgba(188, 178, 235, 0.13);
+  background: rgba(11, 13, 25, 0.24);
+  color: #b5b5c5;
+}
+
+.learning-stage-button:hover {
+  transform: translateY(-2px);
+  border-color: rgba(118, 82, 232, 0.45);
+}
+
+.learning-stage-button.is-active {
+  border-color: rgba(118, 82, 232, 0.5);
+  background: rgba(118, 82, 232, 0.1);
+  color: #4e3a95;
+}
+
+.three-playground-dark .learning-stage-button.is-active {
+  border-color: rgba(183, 167, 255, 0.45);
+  background: rgba(139, 112, 255, 0.14);
+  color: #e0d9ff;
+}
+
+.learning-stage-number {
+  color: #9a8bcc;
+  font-size: 0.61rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.learning-stage-name {
+  overflow: hidden;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.three-playground-fallback {
+  display: none;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  color: #868197;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.three-playground-unavailable .three-playground-fallback {
+  display: flex;
+}
+
+@media (max-width: 850px) {
+  .learning-path-content {
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 0.8fr);
+  }
+
+  .three-playground-scene {
+    height: 330px;
+  }
+
+  .learning-stage-button {
+    gap: 0.4rem;
+    padding: 0.7rem 0.55rem;
+  }
+
+  .learning-stage-name {
+    font-size: 0.66rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .three-playground {
+    width: 88%;
+    padding: 1.4rem;
+    border-radius: 22px;
+  }
+
+  .learning-path-header {
+    margin-bottom: 1rem;
+  }
+
+  .learning-path-content {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .three-playground-scene {
+    height: 310px;
+  }
+
+  .learning-stage-card {
+    min-height: 0;
+  }
+
+  .learning-stage-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .learning-stage-button:last-child {
+    grid-column: span 2;
+  }
+
+  .learning-stage-name {
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .three-playground {
+    width: 86%;
+    padding: 1.1rem;
+  }
+
+  .three-playground-scene {
+    height: 260px;
+  }
+
+  .three-playground-caption {
+    font-size: 0.45rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .learning-stage-button {
+    transition: none;
+  }
+}
